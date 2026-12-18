@@ -1,0 +1,23 @@
+name: flutter_grpc_inspector
+description: gRPC client traffic inspector for Flutter/Dart. Captures calls via ClientInterceptor, parses protobuf wire format without .proto files, exports JSON/HAR.
+version: 0.1.0
+homepage: https://github.com/DaCentSi/flutter_grpc_inspector
+repository: https://github.com/DaCentSi/flutter_grpc_inspector
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  grpc: ^5.0.0
+  protobuf: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  test: ^1.24.0
+  flutter_lints: ^5.0.0
+
+flutter:
